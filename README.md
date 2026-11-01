@@ -4,7 +4,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+RAG+chats+on+Vertex+AI+%2B+Gemini;I+build+ERP+portals+on+ERPNext%2FFrappe;I+build+offline-first+apps+for+the+field;From+client+requirement+to+production" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+RAG+chats+on+Vertex+AI+%2B+Gemini;I+build+ERP+modules+on+ERPNext%2FFrappe;I+build+offline-first+apps+for+the+field;From+client+requirement+to+production" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,10 +25,13 @@ class Rahul:
     role       = "Full Stack Engineer"
     experience = "2.5+ years"
     based_in   = "Hyderabad, India"
-    backend    = ["Python", "Django", "DRF", "ERPNext/Frappe", "Celery", "RabbitMQ", "Redis"]
-    frontend   = ["React", "Next.js", "TypeScript", "Tailwind CSS"]
-    ai         = ["RAG", "Vertex AI Search", "Gemini", "Claude API", "Speech-to-Text", "Vision OCR"]
-    cloud      = ["AWS", "GCP", "Docker", "Nginx"]
+    languages  = ["Python", "JavaScript", "TypeScript", "SQL", "HTML/CSS"]
+    backend    = ["Django", "DRF", "Django Channels", "ERPNext/Frappe", "Celery", "RabbitMQ", "Redis", "JWT/OAuth"]
+    frontend   = ["React.js", "Next.js", "Tailwind CSS", "PWA", "Chrome Extensions"]
+    ai_docs    = ["RAG", "Vertex AI", "Gemini", "Claude API", "Speech-to-Text", "Vision OCR", "Translation", "PyPDF2/pdf2image"]
+    cloud      = ["AWS (EC2, S3, RDS, SES)", "GCP", "Docker", "Nginx", "Gunicorn", "Sentry", "Firebase"]
+    databases  = ["PostgreSQL", "MySQL"]
+    practices  = ["REST API design", "CI/CD", "Agile/Scrum", "Unit & integration testing", "Code reviews"]
     status     = "Open to Full Stack / Backend / AI roles · Immediate joiner"
 ```
 
@@ -40,13 +43,14 @@ class Rahul:
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Samhita — AI platform
+### 🤖 Samhita — AI news & social media platform
 <sub>at Saptharishi Intelligence</sub>
 
-- Multi-turn **RAG chat** on Vertex AI + **Gemini 2.0 Flash** that writes cited op-eds, tweets and briefings
-- **Semantic search** and LLM social listening with trending-theme detection
-- Multilingual ingestion: GCS uploads → **Vision OCR** → translation → indexing
-- **Telugu voice search** with Google Speech-to-Text
+- Built multi-turn **RAG chats** on Vertex AI (**Gemini 2.0 Flash**), one per platform, writing cited briefings
+- Designed a **newspaper clipping extraction** pipeline with **Vision OCR**, translation and **Vertex AI Search**
+- Automated social ingestion from **YouTube, X and Facebook APIs**, feeding **sentiment analysis** dashboards
+- Added **Telugu voice search** (Speech-to-Text) and translation
+- Built the **Next.js / TypeScript** frontend
 
 </td>
 <td width="50%" valign="top">
@@ -54,10 +58,11 @@ class Rahul:
 ### 🏭 Samyak — Custom ERP
 <sub>at Saptharishi Intelligence</sub>
 
-- Procurement, Lab, Grader, Quality and Logistics **portals** on ERPNext/Frappe
-- **Offline-first** grader app with IndexedDB + service worker sync
-- Row-level **RBAC** across ~20 roles
-- File storage migrated to **Google Cloud Storage** with signed URLs
+- Gathered requirements on site and delivered a custom **ERPNext/Frappe** ERP for a shrimp exporter
+- Developed **Procurement, Lab & Quality, Job Card, Logistics, Labour and Utility** modules end to end
+- Built an **offline-first** app for field graders (IndexedDB + service worker sync)
+- Designed **role-based access** for around 10 roles
+- Created logistics and contractor reports; migrated file storage to **Google Cloud Storage**
 
 </td>
 </tr>
@@ -67,9 +72,9 @@ class Rahul:
 ### 🎯 Interview Analyzer
 <sub>personal project</sub>
 
-- LLM debrief analyzer on the **Claude API** with structured JSON output
-- Personalised day-by-day **prep plans** from recurring weak spots
-- **Chrome extension** that saves jobs from Naukri and JSON-LD job pages
+- **Chrome extension** that captures the job description from any job platform
+- Log interview questions; the **Gemini API** analyzes what went wrong
+- Personalised **prep plans** from recurring weak spots
 
 </td>
 <td width="50%" valign="top">
@@ -77,9 +82,12 @@ class Rahul:
 ### 📈 Fintech platforms
 <sub>at Shares Bazaar</sub>
 
-- Built Shares Bazaar, Where2Invest and AlgoBacktester
-- Cut an API from **30 min → 10 sec** with query tuning and caching
-- PhonePe payments, RabbitMQ, FCM, deployed on **AWS**
+- Developed **Shares Bazaar, Where2Invest and AlgoBacktester** end to end with **DRF + Next.js**
+- Designed data models for IPOs, mutual funds, stock prices and masterfile imports
+- Automated financial data ingestion with **Celery on Redis**; **RabbitMQ** for inter-service messaging
+- Built a plan-based **PhonePe** payment flow, blog uploads and **FCM** push
+- Sped up slow APIs with **pagination**; cut email delivery from **30 → 10 min** with HTML emails on **SES**
+- Helped build a Portfolio Management System that saved **₹8–10 lakh a year**
 
 </td>
 </tr>
@@ -103,6 +111,8 @@ class Rahul:
 
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,vscode&theme=dark" />
+
+**Also:** Django Channels · Celery · Gunicorn · Sentry · Jira · Vertex AI · Gemini · Claude API · RAG · Vision OCR · Speech-to-Text · CI/CD · Agile/Scrum
 
 </div>
 
